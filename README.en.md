@@ -147,3 +147,18 @@ DEBUG.md                  # known issues & recovery manual
 ## Troubleshooting
 
 For hard problems consult `DEBUG.md` first (documents root causes and recovery steps of past bugs).
+
+## License
+
+Dual-licensed, pick one:
+
+- **AGPL-3.0-only** — free, if you keep the source open, including when you serve
+  a modified version over a network. Full text in [`LICENSE`](LICENSE).
+- **Commercial license** — paid, if you want to keep your changes closed. See
+  [`COMMERCIAL.md`](COMMERCIAL.md).
+
+Commercial-license contact: **308492886@qq.com**, or open an issue titled
+`commercial license` in this repository.
+
+Copyright (c) 2026 ikunops.
+
